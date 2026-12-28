@@ -13,11 +13,12 @@
 
 <br>
 
+Pls https://goals.rust-lang.org/2026/min-type-reflection.html :prayge:
+
+
 > ### <img src="./assets/stickers/arona-wave.gif" height="32" /> About Me
 
-Hi! I'm a high school student from Italy.
-
-\- Still in high school 'cause yes
+Hi! I'm a student from Italy.
 
 \- I hate frontend.
 
@@ -42,5 +43,4 @@ Poking at:
   
 Home:
   - EndeavourOS
-  - Zed (sucks), fish (sucks), hyprland (sucks), linux (sucks)
-```
+  ```
